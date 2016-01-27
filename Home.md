@@ -11,7 +11,7 @@ Instructions to name, clone, and open an Android application
  
 4.	To **clone a project**, we would need to start a new version of Android Studio
 
-a.	Upon restarting Android Studio, we would need to click **import from VCS **
+a.	Upon restarting Android Studio, we would need to click **import from VCS**
 
 5.	Upon entering credentials, we will be able to click the button called **clone the project** into Android Studio
 
