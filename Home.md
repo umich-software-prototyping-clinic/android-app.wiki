@@ -17,4 +17,4 @@ a.	Upon restarting Android Studio, we would need to click ** import from VCS **
 
 6.	To open a new project on local machine we would need to restart Android Studio
 
-a.	We will need to click on **open a project ** which will allow you to specify which project to open in Android Studio
+a.	We will need to click on **open a project** which will allow you to specify which project to open in Android Studio
