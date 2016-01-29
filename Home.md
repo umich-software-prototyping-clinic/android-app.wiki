@@ -1,5 +1,4 @@
-# Welcome to the Android wiki!
-## This is a template app for entrepreneurs building MVPs for Android apps.
+## This is a the wiki to assist in the development of web applications
 
 Instructions to name, clone, and open an Android application
 
@@ -7,7 +6,7 @@ Instructions to name, clone, and open an Android application
 
 2.	**Click create a new project**; upon creating the project it will ask you a name for the project
 
-3.	To **upload this file** into Version Control we can click either import into CVS or Create Git Repository
+3.	To **upload the files from the project** into Version Control we can click either import into CVS or Create Git Repository
  
 4.	To **clone a project**, we would need to start a new version of Android Studio. Upon restarting Android Studio, we would need to click **import from VCS**
 
