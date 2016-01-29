@@ -10,13 +10,13 @@ In order to download this IDE, please go to https://developer.android.com/develo
 
 Click "install" and follow the basic install instructions
 
-B) Parse Backend Services
+B) **Parse Backend Services**
 
 Parse provides a database that holds data in the form of rows and columns. Each of the columns has a specific attribute like employee, salary and joining date (all of which are correlated to one another).
 
 We suggest using Parse as the backend database for our application
 
-c) Git and Github for version control:
+c) **Git and Github for version control**
 
 Git is a version control system; we can think of it as a series of snapshots of your code. You see a path of these snapshots, in which order they where created. You can make branches to experiment and come back to snapshots you took.
 
