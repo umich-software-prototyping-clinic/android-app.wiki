@@ -4,11 +4,11 @@
 
 2.	**Click create a new project**; upon creating the project it will ask you a name for the project
 
-[[/NewProject.jpg]]
+[[images/NewProject.jpg]]
 
 3.	To **upload the files from the project** into Version Control we can click either import into CVS or Create Git Repository
 
-[[/vcs.png]]
+[[images/vcs.png]]
  
 4.	To **clone a project**, we would need to start a new version of Android Studio. Upon restarting Android Studio, we would need to click **import from VCS**
 
