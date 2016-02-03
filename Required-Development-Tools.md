@@ -1,6 +1,11 @@
 ##Required Development Tools
 
-A) **Android Studio**
+A) **The latest version of Java and the Java Software Development Kit (SDK)**  
+Android applications use Java and the Java SDK to run and be developed respectively:  
+http://www.java.com/en/  
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+B) **Android Studio**
 
 Android Studio is the IDE that we will use to develop our Android applications
 
@@ -8,13 +13,15 @@ In order to download this IDE, please go to https://developer.android.com/develo
 
 Click "install" and follow the basic install instructions
 
-B) **Parse Backend Services**
+C) **Parse Backend Services**
 
-Parse provides a database that holds data in the form of rows and columns. Each of the columns has a specific attribute like employee, salary and joining date (all of which are correlated to one another).
+Parse provides a place to store information necessary for your app, such as a list of users and their associated passwords, or someones profile photos for a social networking site. Data is stored as rows and columns, an example of a column would be username, then a specific row would represent an instance of a user.
 
-We suggest using Parse as the backend database for our application
+We suggest using Parse as the backend database for our application.  
 
-c) **Git and Github for version control**
+Go to https://www.parse.com and select login in the top right corner. Follow the steps to create an account. Once an account is created go to https://www.parse.com/apps/quickstart#parse_data/mobile/android/native/new and follow the instructions to get the Parse SDK setup. From that page there are links to more extensive tutorials on the Parse Application Programming Interface (API).
+
+D) **Git and Github for version control**
 
 Git is a version control system; we can think of it as a series of snapshots of your code. You see a path of these snapshots, in which order they where created. You can make branches to experiment and come back to snapshots you took.
 
@@ -28,6 +35,3 @@ https://training.github.com/kit/courses/github-for-developers.html
 
 And tutorials for those **not** comfortable with command line:  
 https://training.github.com/kit/courses/github-for-everyone.html
-  
-d) **The latest version of Java**  
-http://www.java.com/en/
