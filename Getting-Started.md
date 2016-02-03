@@ -10,8 +10,6 @@
 
 [[images/vcs.png]]
  
-4.	To **clone a project**, we would need to start a new version of Android Studio. Upon restarting Android Studio, we would need to click **import from VCS**
-
-5.	Upon entering credentials, we will be able to click the button called **clone the project** into Android Studio
+4.	To **clone a project** (i.e. download our provided sample code onto your computer and make it available for use), select File, New, Project From Version Control, Github. Enter your github credentials, then in the textfield "Git Repository URL" enter `https://github.com/umich-software-prototyping-clinic/android-app.git`. Fill in the other boxes as desired.
 
 6.	To open a new project on local machine we would need to restart Android Studio. We will need to click on **open a project** which will allow you to specify which project to open in Android Studio
