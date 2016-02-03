@@ -6,5 +6,5 @@ First check out the list of tools necessary to begin developing your **Android**
 Then start checkout instructions for getting started using our sample code:  
 **[Instructions to name, clone, and open an Android application](https://github.com/umich-software-prototyping-clinic/android-app/wiki/Getting-Started)**  
 
-Once you have the code downloaded and project loaded view our button adding tutorial:
+Once you have the code downloaded and project loaded view our button adding tutorial:  
 **[Tutorial to add a button to application](https://github.com/umich-software-prototyping-clinic/android-app/wiki/Add-Button)**
