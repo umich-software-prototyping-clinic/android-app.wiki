@@ -1,6 +1,4 @@
-#Required Development Tools
-
-**Development Tools**
+##Required Development Tools
 
 A) **Android Studio**
 
