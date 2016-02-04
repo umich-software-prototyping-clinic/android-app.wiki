@@ -3,15 +3,21 @@
 A) **The latest version of Java and the Java Software Development Kit (SDK)**  
 Android applications use Java and the Java SDK to run and be developed respectively:  
 http://www.java.com/en/  
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html  
+
+It is important to note that Android applications are typically written in the Java language and that will be our primary focus.
 
 B) **Android Studio**
 
-Android Studio is the IDE that we will use to develop our Android applications
+Android Studio is the Integrated Development Environment (IDE) that we will use to develop our Android applications. This will allow us to write, build, and run our applications all in one place!
 
 In order to download this IDE, please go to https://developer.android.com/develop/index.html and click the link to download the program
 
-Click "install" and follow the basic install instructions
+Click "install" and follow the basic install instructions.
+
+Treehouse.com provides a more detailed installation guide:  
+[Install Android Studio for Mac](http://treehouse.github.io/installation-guides/mac/android-studio-mac.html)
+[Install Android Studio for Windows](http://treehouse.github.io/installation-guides/windows/android-studio-windows.html)
 
 C) **Parse Backend Services**
 
