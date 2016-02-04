@@ -16,7 +16,7 @@ In order to download this IDE, please go to https://developer.android.com/develo
 Click "install" and follow the basic install instructions.
 
 Treehouse.com provides a more detailed installation guide:  
-[Install Android Studio for Mac](http://treehouse.github.io/installation-guides/mac/android-studio-mac.html)
+[Install Android Studio for Mac](http://treehouse.github.io/installation-guides/mac/android-studio-mac.html)  
 [Install Android Studio for Windows](http://treehouse.github.io/installation-guides/windows/android-studio-windows.html)
 
 C) **Parse Backend Services**
