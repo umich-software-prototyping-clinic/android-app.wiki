@@ -6,30 +6,31 @@ This tutorial assumes that you have familiarized yourself with the concepts in t
 
 We need to open the file titled project/res/layout/main.xml and change it to the following:
 
-       <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:layout_width="fill_parent"
-    android:layout_height="fill_parent"
-    >
-<TextView 
-    android:layout_width="fill_parent"
-    android:layout_height="wrap_content"
-    android:text="This is a simple two button app. \r\n \r\n Tell your user what your app does here \r\n \r\n \r\n \r\n"
-    android:padding="10dp"
-    android:textColor="#FFFFFF"
-    />
-<Button
- android:id="@+id/buttonStart"
- android:layout_width="fill_parent"
- android:layout_height="wrap_content"
- android:text="Start"/>
-<Button
- android:id="@+id/buttonStop"
- android:layout_width="fill_parent"
- android:layout_height="wrap_content"
- android:text="Stop"/>
-</LinearLayout>
+	<?xml version="1.0" encoding="utf-8"?>
+	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	    android:orientation="vertical"
+    	android:layout_width="fill_parent"
+    	android:layout_height="fill_parent"
+    	>
+	<TextView 
+	    android:layout_width="fill_parent"
+	    android:layout_height="wrap_content"
+	    android:text="This is a simple two button app. \r\n \r\n Tell your user what your app does 			here \r\n \r\n \r\n \r\n"
+	    android:padding="10dp"
+	    android:textColor="#FFFFFF"
+	    />
+	<Button
+	 android:id="@+id/buttonStart"
+ 	android:layout_width="fill_parent"
+	 android:layout_height="wrap_content"
+	 android:text="Start"/>
+	<Button
+	 android:id="@+id/buttonStop"
+	 android:layout_width="fill_parent"
+	 android:layout_height="wrap_content"
+	 android:text="Stop"/>
+	</LinearLayout>
+
 
 We can the layout XML and add the button element.  Assign an ID with the “@+id” operator.  The + tells Android to generate an ID for this element so that you can reference it in your Java files.
 
