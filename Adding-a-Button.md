@@ -31,6 +31,27 @@ We need to open the file titled project/res/layout/main.xml and change it to the
 	 android:text="Stop"/>
 	</LinearLayout>
 
+We also need to change our AndroidManifest.xml file to the following:
+
+     <?xml version="1.0" encoding="utf-8"?>
+     <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          package="com.idleworx.android.twobuttonapp"
+           android:versionCode="1"
+                android:versionName="1.0">
+        <uses-sdk android:minSdkVersion="8" />
+ 
+             <application android:icon="@drawable/icon" android:label="@string/app_name">
+             <activity android:name=".TwoButtonApp"
+                         android:label="@string/app_name">
+               <intent-filter>
+                  <action android:name="android.intent.action.MAIN" />
+                   <category android:name="android.intent.category.LAUNCHER" />
+               </intent-filter>
+             </activity>
+   
+            </application>
+          </manifest>
+
 
 We can the layout XML and add the button element.  Assign an ID with the “@+id” operator.  The + tells Android to generate an ID for this element so that you can reference it in your Java files.
 
