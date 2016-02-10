@@ -1,4 +1,4 @@
-## This is a the wiki to assist in the development of web applications
+## This is a the wiki to assist in the development of android applications
 
 First check out the list of tools necessary to begin developing your **Android** application:  
 **[Required Development Tools](https://github.com/umich-software-prototyping-clinic/android-app/wiki/Required-Development-Tools)**  
