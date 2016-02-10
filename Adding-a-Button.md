@@ -6,7 +6,7 @@ This tutorial assumes that you have familiarized yourself with the concepts in t
 
 We need to open the file titled project/res/layout/main.xml and change it to the following:
 
-	<?xml version="1.0" encoding="utf-8"?>
+`	<?xml version="1.0" encoding="utf-8"?>
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
 	    android:orientation="vertical"
     	android:layout_width="fill_parent"
@@ -30,9 +30,9 @@ We need to open the file titled project/res/layout/main.xml and change it to the
 	 android:layout_height="wrap_content"
 	 android:text="Stop"/>
 	</LinearLayout>
-
+`
 We also need to change our AndroidManifest.xml file to the following:
-
+`
      <?xml version="1.0" encoding="utf-8"?>
      <manifest xmlns:android="http://schemas.android.com/apk/res/android"
           package="com.idleworx.android.twobuttonapp"
@@ -51,7 +51,7 @@ We also need to change our AndroidManifest.xml file to the following:
    
             </application>
           </manifest>
-
+`
 We should next run this code in an emulator to produce the following result:
 
 ![](http://i.imgur.com/leLFNE3.png)
@@ -59,7 +59,7 @@ We should next run this code in an emulator to produce the following result:
 **2.Adding on click code to make the buttons useful**
 
 Please change the main java file for the program to the following:
-
+`
 	package com.idleworx.android.twobuttonapp;
 	 
 	import android.app.Activity;
@@ -135,5 +135,5 @@ Please change the main java file for the program to the following:
 	   super.onDestroy();
 	 }
 	}
-
+`
 This will cause the program to execute actions on clicking and will thereby add functional buttons to the app.
