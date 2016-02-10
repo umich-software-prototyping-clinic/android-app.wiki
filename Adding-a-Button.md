@@ -52,6 +52,10 @@ We also need to change our AndroidManifest.xml file to the following:
             </application>
           </manifest>
 
+We should next run this code in an emulator to produce the following result:
+
+![](http://i.imgur.com/leLFNE3.png)
+
 
 We can the layout XML and add the button element.  Assign an ID with the “@+id” operator.  The + tells Android to generate an ID for this element so that you can reference it in your Java files.
 
