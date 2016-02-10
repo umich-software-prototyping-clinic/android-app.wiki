@@ -2,7 +2,7 @@ This tutorial will teach you to add a button to an android app.
 
 This tutorial assumes that you have familiarized yourself with the concepts in the Introduction. already have an activity in the project and you are using an XML layout.
 
-**1. Creating a simple layout**
+**1. Creating a simple layout to produce a visual button**
 
 We need to open the file titled project/res/layout/main.xml and change it to the following:
 
@@ -56,45 +56,83 @@ We should next run this code in an emulator to produce the following result:
 
 ![](http://i.imgur.com/leLFNE3.png)
 
+**2.Adding on click code to make the buttons useful**
 
-We can the layout XML and add the button element.  Assign an ID with the “@+id” operator.  The + tells Android to generate an ID for this element so that you can reference it in your Java files.
+Please change the main java file for the program to the following:
 
-This is an example. Your layout and text elements will probably be very different. In this example case, the ID of the button is “close”.
+	package com.idleworx.android.twobuttonapp;
+	 
+	import android.app.Activity;
+	import android.os.Bundle;
+	import android.util.Log;
+	import android.view.View;
+	import android.view.View.OnClickListener;
+	import android.widget.Button;
+	import android.widget.Toast;
+	 
+	public class TwoButtonApp extends Activity {
+		 
+	 private static String logtag = "TwoButtonApp";//for use as the tag when logging 
+	   
+	 /** Called when the activity is first created. */
+		@Override
+		public void onCreate(Bundle savedInstanceState) {
+			super.onCreate(savedInstanceState);
+			setContentView(R.layout.main);
+			 
+			Button buttonStart = (Button)findViewById(R.id.buttonStart);        
+		 buttonStart.setOnClickListener(startListener); // Register the onClick listener with the implementation above
+		   
+		 Button buttonStop = (Button)findViewById(R.id.buttonStop);        
+		 buttonStop.setOnClickListener(stopListener); // Register the onClick listener with the implementation above
+		}
+		 
+		//Create an anonymous implementation of OnClickListener
+		private OnClickListener startListener = new OnClickListener() {
+			public void onClick(View v) {
+			  Log.d(logtag,"onClick() called - start button");              
+			  Toast.makeText(TwoButtonApp.this, "The Start button was clicked.", Toast.LENGTH_LONG).show();
+			  Log.d(logtag,"onClick() ended - start button");
+			}
+		};
+		 
+		// Create an anonymous implementation of OnClickListener
+		private OnClickListener stopListener = new OnClickListener() {
+			public void onClick(View v) {
+			 Log.d(logtag,"onClick() called - stop button"); 
+			 Toast.makeText(TwoButtonApp.this, "The Stop button was clicked.", Toast.LENGTH_LONG).show();
+			  Log.d(logtag,"onClick() ended - stop button");
+			} 
+		};
+		 
+		 
+		@Override
+	 protected void onStart() {//activity is started and visible to the user
+	  Log.d(logtag,"onStart() called");
+	  super.onStart();  
+	 }
+	 @Override
+	 protected void onResume() {//activity was resumed and is visible again
+	  Log.d(logtag,"onResume() called");
+	  super.onResume();
+	   
+	 }
+	 @Override
+	 protected void onPause() { //device goes to sleep or another activity appears
+	  Log.d(logtag,"onPause() called");//another activity is currently running (or user has pressed Home)
+	  super.onPause();
+	   
+	 }
+	 @Override
+	 protected void onStop() { //the activity is not visible anymore
+	  Log.d(logtag,"onStop() called");
+	  super.onStop();
+	   
+	 }
+	 @Override
+	 protected void onDestroy() {//android has killed this activity
+	   Log.d(logtag,"onDestroy() called");
+	   super.onDestroy();
+	 }
+	}
 
-<Button android:id="@+id/close"
-    android:layout_width="fill_parent"
-    android:layout_height="wrap_content"
-    android:layout_alignParentBottom="true"
-    android:text="@string/title_close" />
-
-Open the activity class.  Add a class property to hold a reference to the button.
-
-The code follows below:
-
-private Button closeButton;
-If you haven’t already, override the onCreate method.
-Code block	   
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-}
-For this example, we don’t need the saved instance state, so ignore it.
-Now, in the onCreate method, attach a listener to the click event for the button.  This example will call “finish()” on the activity, the Android analog of clicking the close button on a window.
-Code block	   
-protected void onCreate(Bundle savedInstanceState) {
-  this.setContentView(R.layout.layoutxml);
-  this.closeButton = (Button)this.findViewById(R.id.close);
-  this.closeButton.setOnClickListener(new OnClickListener() {
-    @Override
-    public void onClick(View v) {
-      finish();
-    }
-  });
-}
-
-Here’s a short description of what’s happening. We first, get the button ID.  The ID created earlier in the layout, “close”, is compiled by Android and assigned a unique integer ID which is available to the application through the “R” class, which I assume is short for “Resources”.
-
-Request a reference to the button from the activity by calling “findViewById”.  The button has to be retrieved from the activity because while an ID is unique in an activity, it is not unique among all activities.
-
-Assign the retrieved button to an instance variable so that if you need it later, you can easily find it without having to query for it again.
-
-Create a class implementing “OnClickListener” and set it as the on click listener for the button.
