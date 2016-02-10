@@ -136,3 +136,4 @@ Please change the main java file for the program to the following:
 	 }
 	}
 
+This will cause the program to execute actions on clicking and will thereby add functional buttons to the app.
