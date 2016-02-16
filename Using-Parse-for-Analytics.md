@@ -12,10 +12,10 @@ Select your desired application:
 ![Parse Application Selection Screen](http://i.imgur.com/VN5wORB.png)  
 
 Navigate to the Analytics tab, and then play around with the metrics provided for your application:  
-![Active Users](http://imgur.com/Eo88QGo)  
+![Active Users](http://i.imgur.com/Eo88QGo.png)  
 
 
-![Request Tracking](http://imgur.com/19b9D9D)  
+![Request Tracking](http://i.imgur.com/19b9D9D.png)  
 
 
 ###Customized Analytics  
@@ -26,4 +26,3 @@ Custom analytics that are relevant to your specific application requirements can
 [iOS API Reference](https://parse.com/docs/ios/api/Classes/PFAnalytics.html)  
 
 This github will have platform specific guides coming shortly!  Anyways back to an Android guide:  
-
