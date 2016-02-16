@@ -12,7 +12,7 @@ Select your desired application:
 ![Parse Application Selection Screen](http://i.imgur.com/VN5wORB.png)  
 
 Navigate to the Analytics tab, and then play around with the metrics provided for your application:  
-![Active Users](http://i.imgur.com/Eo88QGo.png)  
+![Active Users](http://i.imgur.com/iVfn4ZI.png)  
 
 
 ![Request Tracking](http://i.imgur.com/19b9D9D.png)  
