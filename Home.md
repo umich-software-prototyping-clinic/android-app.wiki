@@ -10,5 +10,8 @@ We can start our Android development by following these steps:
 2. Then checkout instructions for getting started using our sample code:  
 **[Instructions to name, clone, and open an Android application](https://github.com/umich-software-prototyping-clinic/android-app/wiki/Getting-Started)**  
 
+3.  Then checkout a brief overview of the different important parts of an android project:  
+**[Understanding the Android Project Layout](https://github.com/umich-software-prototyping-clinic/android-app/wiki/understanding-the-android-project-layout)**  
+
 4. Once you have the code downloaded and project loaded view our button adding tutorial:  
 **[Tutorial to add a button to application](https://github.com/umich-software-prototyping-clinic/android-app/wiki/Adding-a-Button)**
