@@ -1,3 +1,5 @@
+[Please see the web glossary for a full list of terms](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Glossary)
+
 **Integrated Development Environment (IDE)**  
 An IDE is a place where you can write your code, turn it from human readable words into machine readable information (compile) and run your code.  
 
