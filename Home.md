@@ -1,8 +1,8 @@
 # Welcome to the Android app wiki!
 ### This is a  wiki for entrepreneurs building MVPs for Android applications.
-This wiki will guide you through downloading the example app and starting to develop your own app. You will need a personal computer and need to be open to learning some development on your own. We will get you started and then guide you with some useful tutorials so that you can make your own app.
+This wiki will guide you through downloading the example app and starting to develop your own app. You will need a personal computer and need to be open to learning some development on your own. This guide will get you started and provide useful tutorials so that you can make your own app.
 
-We can start our Android development by following these steps:
+To get started follow these steps:
 
 1. First check out and install the list of tools necessary to begin developing your **Android** application:  
 **[Required Development Tools](https://github.com/umich-software-prototyping-clinic/android-app/wiki/Required-Development-Tools)**  
