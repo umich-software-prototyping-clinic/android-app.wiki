@@ -9,7 +9,7 @@ It is important to note that Android applications are typically written in the J
 
 B) **Android Studio**
 
-Android Studio is the Integrated Development Environment (IDE) that we will use to develop our Android applications. This will allow us to write, build, and run our applications all in one place!
+Android Studio is the Integrated Development Environment (IDE) that will be used to develop your Android applications. This will allow you to write, build, and run applications all in one place!
 
 In order to download this IDE, please go to https://developer.android.com/develop/index.html and click the link to download the program
 
@@ -23,13 +23,13 @@ C) **Parse Backend Services**
 
 Parse provides a place to store information necessary for your app, such as a list of users and their associated passwords, or someones profile photos for a social networking site. Data is stored as rows and columns, an example of a column would be username, then a specific row would represent an instance of a user.
 
-We suggest using Parse as the backend database for our application.  
+This guide suggests using Parse as the backend database for mobile applications.  
 
 Go to https://www.parse.com and select login in the top right corner. Follow the steps to create an account. Once an account is created go to https://www.parse.com/apps/quickstart#parse_data/mobile/android/native/new and follow the instructions to get the Parse SDK setup. From that page there are links to more extensive tutorials on the Parse Application Programming Interface (API).
 
 D) **Git and Github for version control**
 
-Git is a version control system; we can think of it as a series of snapshots of your code. You see a path of these snapshots, in which order they where created. You can make branches to experiment and come back to snapshots you took.
+Git is a version control system; think of it as a series of snapshots of your code. You see a path of these snapshots, in which order they where created. You can make branches to experiment and come back to snapshots you took.
 
 Git has a lot of documentation online so please review it as well if possible. Knowing git will help you a lot. 
 GitHub, is a web-site on which you can publish your Git repositories and collaborate with other people.
