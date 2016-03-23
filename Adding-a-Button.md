@@ -4,7 +4,7 @@ This tutorial assumes that you have familiarized yourself with the concepts in t
 
 **1. Creating a simple layout to produce a visual button**
 
-We need to open the file titled project/res/layout/main.xml and change it to the following:
+Open the file titled project/res/layout/main.xml and change it to the following:
 
 	<?xml version="1.0" encoding="utf-8"?>
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -31,7 +31,7 @@ We need to open the file titled project/res/layout/main.xml and change it to the
 	 android:text="Stop"/>
 	</LinearLayout>
 
-We also need to change our AndroidManifest.xml file to the following:
+Now change the AndroidManifest.xml file to the following:
 
      <?xml version="1.0" encoding="utf-8"?>
      <manifest xmlns:android="http://schemas.android.com/apk/res/android"
@@ -52,7 +52,7 @@ We also need to change our AndroidManifest.xml file to the following:
             </application>
           </manifest>
 
-We should next run this code in an emulator to produce the following result:
+Next, run this code in an emulator to produce the following result:
 
 ![](http://i.imgur.com/leLFNE3.png)
 
