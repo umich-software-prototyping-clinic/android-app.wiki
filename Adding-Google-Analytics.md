@@ -4,7 +4,7 @@ In order to add Google Analytics to your application, you must first verify a co
 1. You have a google account, if not [create one here](https://accounts.google.com/SignUp?continue=https%3A%2F%2Fwww.google.com%2F&hl=en).  
 2. In your cradle-wrapper.properties file your have the line:  
 `distributionUrl=https\://services.gradle.org/distributions/gradle-2.10-all.zip`  
-If the number at the end of the line is different, you must change it to 2.10.  
+_If the number at the end of the line is different, you must change it to 2.10.  _
 
 
 Now follow the guide provided by Google here:
