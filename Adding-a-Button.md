@@ -4,7 +4,7 @@ This tutorial assumes that you have familiarized yourself with the concepts in t
 
 **1. Creating a simple layout to produce a visual button**
 
-We need to open the file titled project/res/layout/main.xml and change it to the following:
+It is needed to open the file titled project/res/layout/main.xml and change it to the following:
 
 	<?xml version="1.0" encoding="utf-8"?>
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -31,7 +31,7 @@ We need to open the file titled project/res/layout/main.xml and change it to the
 	 android:text="Stop"/>
 	</LinearLayout>
 
-We also need to change our AndroidManifest.xml file to the following:
+It is also needed to change our AndroidManifest.xml file to the following:
 
      <?xml version="1.0" encoding="utf-8"?>
      <manifest xmlns:android="http://schemas.android.com/apk/res/android"
@@ -52,7 +52,7 @@ We also need to change our AndroidManifest.xml file to the following:
             </application>
           </manifest>
 
-We should next run this code in an emulator to produce the following result:
+It should be necessary to next run this code in an emulator to produce the following result:
 
 ![](http://i.imgur.com/leLFNE3.png)
 
@@ -140,9 +140,9 @@ This will cause the program to execute actions on clicking and will thereby add 
 
 **Try It Yourself**
 
-A. We can try to change the button so that it changes color when pressed 
+A. It is possible to try to change the button so that it changes color when pressed 
 
-To do this we need to first open the file titled project/res/layout/main.xml and change the lines:
+To do this it is needed to first open the file titled project/res/layout/main.xml and change the lines:
 
 	<Button
 	 android:id="@+id/buttonStart"
@@ -167,9 +167,9 @@ to the following:
 
 This will change the two buttons in our example app to a button which changes color when pressed.
 
-B. We can also change create a button which changes text when pressed
+B. Create a button which changes text when pressed
 
-To make the button text changeable when clicked we can add a on-click listener to the main java file;  we need to add the following code in order to be able to make it function properly.
+To make the button text changeable when clicked it is possible to add a on-click listener to the main java file; it is needed to add the following code in order to be able to make it function properly.
 
 	Button b = (Button) findViewById(R.id.button);
 
@@ -181,9 +181,9 @@ To make the button text changeable when clicked we can add a on-click listener t
 	   }
 	});
 
-C. We can also create a Radio Button which changes screen elements when pressed
+C. Create a Radio Button which changes screen elements when pressed
 
-In order to create a radio button which can be pressed we need to add the following code to project/res/layout/main.xml:
+In order to create a radio button which can be pressed it is needed to add the following code to project/res/layout/main.xml:
  
 	<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
 		android:layout_width="fill_parent"
@@ -218,7 +218,7 @@ In order to create a radio button which can be pressed we need to add the follow
 
 	</LinearLayout>
 
-We also need to add the following code to the main java file:
+It is also needed to add the following code to the main java file:
 
 	package com.mkyong.android;
 
