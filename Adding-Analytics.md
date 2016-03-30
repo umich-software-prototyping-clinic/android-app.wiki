@@ -1,3 +1,7 @@
+#Adding Parse Analytics  
+Add the following line to your MainActivity.java onCreate() method:  
+`ParseAnalytics.trackAppOpenedInBackground(getIntent());`  
+
 # Adding Google Analytics  
 
 In order to add Google Analytics to your application, you must first verify a couple things:  
@@ -15,4 +19,3 @@ When **creating your configuration file** for use with the provided example appl
 **When adding code**, anywhere the guide provided by Google writes "AnalyticsApplication" it equates to "ExampleApp" for this guides app.  Additionally for logging when the screen changes, start by adding the code given in your `onCreate()` methods, bear in mind that the parameters for the first two lines of code are all string values you may set to whatever you desire.  
 
 When you're all set following the Google guide, go to [analytics.google.com](https://www.analytics.google.com) to see the analytics on your application.
-
