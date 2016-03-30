@@ -10,9 +10,9 @@ _If the number at the end of the line is different, you must change it to 2.10_
 Now follow the guide provided by Google here:
 [Get Started With Google Analytics for Android](https://developers.google.com/analytics/devguides/collection/android/v4/)  
 
-When creating your configuration file for use with the provided example application for this guide, then ensure your app name is **ExampleApp** and your package name is **com.parse.exampleapp**. Otherwise use the appropriate name and package for your application.  
+When **creating your configuration file** for use with the provided example application for this guide, then ensure your app name is **ExampleApp** and your package name is **com.parse.exampleapp**. Otherwise use the appropriate name and package for your application.  
 
-When adding code, anywhere the guide provided by Google writes "AnalyticsApplication" it equates to "ExampleApp" for this guides app.  Additionally for logging when the screen changes, start by adding the code given in your `onCreate()` methods, bear in mind that the parameters for the first two lines of code are all string values you may set to whatever you desire.  
+**When adding code**, anywhere the guide provided by Google writes "AnalyticsApplication" it equates to "ExampleApp" for this guides app.  Additionally for logging when the screen changes, start by adding the code given in your `onCreate()` methods, bear in mind that the parameters for the first two lines of code are all string values you may set to whatever you desire.  
 
 When you're all set following the Google guide, go to [analytics.google.com](https://www.analytics.google.com) to see the analytics on your application.
 
