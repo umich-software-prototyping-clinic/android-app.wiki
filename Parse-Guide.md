@@ -1,4 +1,4 @@
-# Sign up for Parse
+# Hosting a Parse API
 You need your own parse account to use the template app. Accounts are free, but Parse starts charging after a certain level of activity. For an MVP, you will not reach that threshold.
 
 
