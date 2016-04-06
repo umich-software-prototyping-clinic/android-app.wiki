@@ -22,6 +22,6 @@
 
 
 ### **Do this Step**
-6.	Restart Android Studio. Then click on **open a project** which will allow you to specify which project to open in Android Studio. Navigate to the project folder you downloaded in step 2 and then open the file build.gradle. 
+6.	Restart Android Studio. Then click on **open a project** which will allow you to specify which project to open in Android Studio. Navigate to the project folder you downloaded in step 2 and then open the file build.gradle. Later on this project will show up in the left in recent projects.
 
 ![](http://i.imgur.com/a6uwtpL.png)
