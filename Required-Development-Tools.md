@@ -25,7 +25,7 @@ Parse provides a place to store information necessary for your app, such as a li
 
 This guide suggests using Parse as the backend database for mobile applications.  
 
-Go to https://www.parse.com and select login in the top right corner. Follow the steps to create an account. Once an account is created go to https://www.parse.com/apps/quickstart#parse_data/mobile/android/native/new and follow the instructions to get the Parse SDK setup. From that page there are links to more extensive tutorials on the Parse Application Programming Interface (API).
+Go to [our parse service guide](https://github.com/umich-software-prototyping-clinic/android-app/wiki/Parse-Guide). Follow the steps to create an account. Once an account is created go to https://www.parse.com/apps/quickstart#parse_data/mobile/android/native/new and follow the instructions to get the Parse SDK setup. From that page there are links to more extensive tutorials on the Parse Application Programming Interface (API).
 
 D) **Git and Github for version control**
 
