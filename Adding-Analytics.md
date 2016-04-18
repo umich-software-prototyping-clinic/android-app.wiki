@@ -18,4 +18,13 @@ When **creating your configuration file** for use with the provided example appl
 
 **When adding code**, anywhere the guide provided by Google writes "AnalyticsApplication" it equates to "ExampleApp" for this guides app.  Additionally for logging when the screen changes, start by adding the code given in your `onCreate()` methods, bear in mind that the parameters for the first two lines of code are all string values you may set to whatever you desire.  
 
-When you're all set following the Google guide, go to [analytics.google.com](https://www.analytics.google.com) to see the analytics on your application.
+When you're all set following the Google guide, go to [analytics.google.com](https://www.analytics.google.com) to see the analytics on your application.  
+
+##Adding User Tracking
+In order to add user tracking you must use the parse object ids to uniquely identify logged in users.  
+
+Assuming your google analytics tracker instance is called "mTracker". On a logged in user call the code:  
+` mTracker.set("&uid",  currentUser.getObjectId() );`  
+This will tell google analytics the specific objectID of the currently logged in user.  
+
+In order to find these users type in the analytics search bar "User Explorer" and click to go to view all unique users.
